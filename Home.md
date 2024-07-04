@@ -4,3 +4,5 @@ Unfortunately, there is only 1 wiki page.
 > Yeah.
 > 
 > There is not much.
+
+[Cost](https://github.com/Chris-tattoo/ChrisTattoo/wiki/Cost)
